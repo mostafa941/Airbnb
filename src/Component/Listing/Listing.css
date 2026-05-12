@@ -1,0 +1,96 @@
+#listing {
+    width: 100%;
+    height: 140vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: white;
+    margin-top: 150px;
+
+}
+
+#listing form {
+    width: 70%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    flex-direction: column;
+    gap: 10px;
+
+}
+
+.listingtitle {
+    font-size: 40px;
+    font-weight: 300;
+    color: black;
+}
+
+#listing .list {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+}
+
+#listing .list label {
+    font-size: 20px;
+    font-weight: 300;
+    color: rgb(56, 55, 55);
+}
+
+
+#listing .list input {
+    width: 90%;
+    padding: 7px;
+    box-sizing: border-box;
+    outline: none;
+    border: 1px solid rgb(71, 71, 70);
+    font-size: 15px;
+    font-weight: 300;
+    border-radius: 5px;
+}
+
+#listing .list #category {
+    width: 90%;
+    padding: 7px;
+    box-sizing: border-box;
+    outline: none;
+    border: 1px solid rgb(71, 71, 70);
+    font-size: 15px;
+    font-weight: 300;
+    border-radius: 5px;
+}
+
+#listing .list textarea {
+    width: 90%;
+    padding: 7px;
+    box-sizing: border-box;
+    outline: none;
+    border: 1px solid rgb(71, 71, 70);
+    font-size: 15px;
+    font-weight: 300;
+    border-radius: 5px;
+}
+
+#listbtn {
+    background-color: rgb(247, 8, 8);
+    border: 1px solid rgb(247, 8, 8);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    border-radius: 30px;
+    font-size: 18px;
+    padding: 10px 40px;
+    transition: all 0.3s;
+    cursor: pointer;
+
+}
+
+#signupbtn:active {
+    scale: 0.97;
+}
